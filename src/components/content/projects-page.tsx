@@ -24,6 +24,7 @@ const projects = [
     title: "Video Sentiment Analysis",
     description: "Unlocking insights from video by analyzing emotions and sentiment.",
     stack: ["Machine Learning", "Deep Learning"],
+    link: "https://github.com/Sarthak702-droid/video-sentiment-analysis",
   },
 ];
 
