@@ -18,7 +18,7 @@ const projects = [
     title: "Project Gamma",
     description: "A data visualization dashboard for financial analytics.",
     stack: ["D3.js", "Python", "Flask"],
-    link: "#",
+    link: "https://github.com/Sarthak702-droid/Shofify-sales-dashboard",
   },
   {
     title: "Project Delta",
