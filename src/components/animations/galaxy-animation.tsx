@@ -352,5 +352,5 @@ export default function Galaxy({
     transparent
   ]);
 
-  return <div ref={ctnDom} className="w-full h-full absolute top-0 left-0" {...rest} />;
+  return <div ref={ctnDom} className="w-full h-full absolute inset-0" {...rest} />;
 }
