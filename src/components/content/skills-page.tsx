@@ -5,7 +5,7 @@ import { Badge } from '@/components/ui/badge';
 import { BrainCircuit, BarChartHorizontal, HeartHandshake } from 'lucide-react';
 
 const skills = {
-  "Data Science & ML": ["Python", "Pandas", "NumPy", "Scikit-learn", "TensorFlow", "PyTorch"],
+  "Data Science & ML": ["Python", "Pandas", "NumPy", "Scikit-learn", "TensorFlow", "PyTorch", "Supervised Learning", "Unsupervised Learning"],
   "Data Analysis & Visualization": ["SQL", "Tableau", "Power BI", "Matplotlib", "Seaborn"],
   "Soft Skills": ["Problem Solving", "Communication", "Teamwork", "Agile Methodologies"]
 };
