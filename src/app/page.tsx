@@ -50,7 +50,7 @@ const pageDetails = [
 const SidebarNav = () => {
     const { currentPage, turnPage } = useBook();
     return (
-        <aside className="absolute top-1/2 -translate-y-1/2 left-8 h-auto w-16 md:w-64 z-50 flex items-center justify-start p-4">
+        <aside className="absolute top-1/2 -translate-y-1/2 left-2 h-auto w-16 md:w-64 z-50 flex items-center justify-start p-4">
             <div className="flex flex-col gap-4 p-2 rounded-full border border-white/10 bg-black/20 backdrop-blur-md">
                 {pageDetails.map((page, index) => (
                     <button
@@ -126,5 +126,3 @@ export default function Home() {
         </main>
     );
 }
-
-    
