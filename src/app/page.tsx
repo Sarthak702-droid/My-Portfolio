@@ -50,7 +50,7 @@ const pageDetails = [
 const SidebarNav = () => {
     const { currentPage, turnPage } = useBook();
     return (
-        <aside className="absolute top-0 left-0 h-full w-16 md:w-64 z-50 flex justify-center py-8">
+        <aside className="absolute top-0 left-0 h-full w-16 md:w-64 z-50 flex justify-start py-8 px-4">
             <div className="flex flex-col gap-4 p-2 rounded-full border border-white/10 bg-black/20 backdrop-blur-md">
                 {pageDetails.map((page, index) => (
                     <button
