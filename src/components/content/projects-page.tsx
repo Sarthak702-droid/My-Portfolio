@@ -12,13 +12,14 @@ const projects = [
     title: "Brain Tumor Analysis",
     description: "A deep learning model to detect and classify brain tumors from MRI scans.",
     stack: ["Python", "Machine Learning", "Deep Learning"],
+    link: "https://github.com/Sarthak702-droid/Brain-Tumor-Detection",
     imageId: "brain-mri",
-    link: "https://github.com/Sarthak702-droid/Brain-Tumor-Detection"
   },
   {
-    title: "Project Beta",
+    title: "Shofify-sales-dashboard",
     description: "A real-time collaborative whiteboard application using WebSockets.",
-    stack: ["React", "Node.js", "Socket.IO"],
+    link: "https://github.com/Sarthak702-droid/Shofify-sales-dashboard",
+    stack: [],
     imageId: "project-beta",
   },
   {
