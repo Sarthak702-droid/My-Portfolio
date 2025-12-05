@@ -4,7 +4,7 @@ import * as THREE from 'three';
 import AnimationCanvas from './animation-canvas';
 
 const ColorBendsAnimation: React.FC = () => {
-  const onCanvasReady = useCallback(({ scene, camera }: { scene: THREE.Scene, camera: THREE.PerspectiveCamera }) => {
+  const onCanvasReady = useCallback(({ scene, camera, renderer }: { scene: THREE.Scene, camera: THREE.PerspectiveCamera, renderer: THREE.WebGLRenderer }) => {
     camera.position.z = 1;
 
     const fragmentShader = `
