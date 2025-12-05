@@ -18,7 +18,6 @@ const projects = [
     title: "Project Gamma",
     description: "A data visualization dashboard for financial analytics.",
     stack: ["D3.js", "Python", "Flask"],
-    imageId: "project-gamma",
   },
   {
     title: "Project Delta",
