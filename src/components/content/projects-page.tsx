@@ -24,7 +24,6 @@ const projects = [
     title: "Project Delta",
     description: "A mobile-first social media app for niche communities.",
     stack: ["React Native", "Firebase"],
-    imageId: "project-delta",
   },
 ];
 
