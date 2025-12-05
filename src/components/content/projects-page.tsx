@@ -13,7 +13,7 @@ const projects = [
     description: "A deep learning model to detect and classify brain tumors from MRI scans.",
     stack: ["Python", "Machine Learning", "Deep Learning"],
     link: "https://github.com/Sarthak702-droid/Brain-Tumor-Detection",
-    imageId: "",
+    imageId: "brain-mri",
   },
   {
     title: "Project Gamma",
