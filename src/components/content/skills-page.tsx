@@ -2,17 +2,17 @@ import React from 'react';
 import { GlassPanel } from '@/components/ui/glass-panel';
 import { motion } from 'framer-motion';
 import { Badge } from '@/components/ui/badge';
-import { Code, ToyBrick, HeartHandshake } from 'lucide-react';
+import { BrainCircuit, BarChartHorizontal, HeartHandshake } from 'lucide-react';
 
 const skills = {
-  "Tech": ["React", "Next.js", "TypeScript", "Node.js", "GraphQL", "Python", "SQL", "WebGL"],
-  "Tools": ["Figma", "Git", "Docker", "Vercel", "Firebase", "Blender", "Adobe CC", "Jira"],
-  "Soft Skills": ["Communication", "Teamwork", "Problem Solving", "UX/UI Design", "Agile Methodologies", "Leadership"]
+  "Data Science & ML": ["Python", "Pandas", "NumPy", "Scikit-learn", "TensorFlow", "PyTorch"],
+  "Data Analysis & Visualization": ["SQL", "Tableau", "Power BI", "Matplotlib", "Seaborn"],
+  "Soft Skills": ["Problem Solving", "Communication", "Teamwork", "Agile Methodologies"]
 };
 
 const icons = {
-  "Tech": <Code />,
-  "Tools": <ToyBrick />,
+  "Data Science & ML": <BrainCircuit />,
+  "Data Analysis & Visualization": <BarChartHorizontal />,
   "Soft Skills": <HeartHandshake />
 }
 
@@ -36,23 +36,52 @@ const SkillsPage = () => {
         >
           My Arsenal
         </motion.h2>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {Object.entries(skills).map(([category, list], index) => (
-            <motion.div
-              key={category}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <motion.div
+              key="Data Science & ML"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.2 + index * 0.2 }}
+              transition={{ duration: 0.5, delay: 0.2 }}
+              className="md:col-span-1"
             >
               <h3 className="flex items-center gap-2 font-headline text-2xl text-accent mb-4">
-                {icons[category as keyof typeof icons]}
-                {category}
+                {icons["Data Science & ML"]}
+                Data Science & ML
               </h3>
               <div className="flex flex-wrap gap-2">
-                {list.map(skill => <SkillTag key={skill}>{skill}</SkillTag>)}
+                {skills["Data Science & ML"].map(skill => <SkillTag key={skill}>{skill}</SkillTag>)}
               </div>
             </motion.div>
-          ))}
+            <motion.div
+              key="Data Analysis & Visualization"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5, delay: 0.4 }}
+              className="md:col-span-1"
+            >
+              <h3 className="flex items-center gap-2 font-headline text-2xl text-accent mb-4">
+                {icons["Data Analysis & Visualization"]}
+                Data Analysis & Visualization
+              </h3>
+              <div className="flex flex-wrap gap-2">
+                {skills["Data Analysis & Visualization"].map(skill => <SkillTag key={skill}>{skill}</SkillTag>)}
+              </div>
+            </motion.div>
+           <motion.div
+              key="Soft Skills"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5, delay: 0.6 }}
+              className="md:col-span-2"
+            >
+              <h3 className="flex items-center gap-2 font-headline text-2xl text-accent mb-4">
+                {icons["Soft Skills"]}
+                Soft Skills
+              </h3>
+              <div className="flex flex-wrap gap-2">
+                {skills["Soft Skills"].map(skill => <SkillTag key={skill}>{skill}</SkillTag>)}
+              </div>
+            </motion.div>
         </div>
       </GlassPanel>
     </div>
