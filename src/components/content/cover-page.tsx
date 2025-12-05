@@ -68,7 +68,7 @@ const CoverPage = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 1.7 }}
         >
-          Crafting digital stories and immersive web applications with passion and precision. Welcome to my world.
+          Uncovering insights from data and building intelligent solutions. Welcome to my world.
         </motion.p>
         <motion.div
           className="mt-10"
