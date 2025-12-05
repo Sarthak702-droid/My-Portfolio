@@ -61,7 +61,7 @@ const ProjectCard = ({ project }: { project: typeof projects[0] }) => (
 
 const ProjectsPage = () => {
   return (
-    <div className="w-full h-full flex flex-col items-center justify-center p-8 overflow-y-auto">
+    <div className="w-full h-full flex flex-col items-center justify-center p-8 md:pl-24 lg:pl-72 overflow-y-auto">
       <motion.h2
           className="font-headline text-4xl text-primary mb-8 text-center"
           initial={{ opacity: 0, y: -20 }}
