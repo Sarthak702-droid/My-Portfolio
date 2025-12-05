@@ -6,6 +6,7 @@ import { motion } from 'framer-motion';
 import { Badge } from '@/components/ui/badge';
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
+import ShapeBlur from '../animations/shape-blur';
 
 const projects = [
   {
@@ -38,25 +39,37 @@ const ProjectCard = ({ project }: { project: {title: string, description: string
   const image = project.imageId ? PlaceHolderImages.find(p => p.id === project.imageId) : null;
   
   return (
-  <motion.div whileHover={{ y: -10, rotateX: 10, scale: 1.05 }} className="w-full h-full" style={{ perspective: 1000 }}>
-    <Card className="bg-background/50 backdrop-blur-sm border-white/10 w-full h-full flex flex-col">
-      <CardHeader>
-        <CardTitle className="font-headline text-primary">{project.title}</CardTitle>
-        <CardDescription className="text-muted-foreground">{project.description}</CardDescription>
-      </CardHeader>
-      <CardContent className="flex-grow flex flex-col justify-between">
-        <div>
-           
-          <div className="flex flex-wrap gap-2 mb-4">
-            {project.stack.map(tech => <Badge key={tech} variant="secondary">{tech}</Badge>)}
-          </div>
-        </div>
-        {project.link && <Button asChild className="w-full">
-            <a href={project.link} target="_blank" rel="noopener noreferrer">Open Case Study</a>
-        </Button>}
-      </CardContent>
-    </Card>
-  </motion.div>
+    <div className="relative w-full h-full group">
+      <div className="absolute inset-0.5 bg-background/50 rounded-lg z-10">
+        <ShapeBlur 
+            variation={0}
+            shapeSize={0.5}
+            roundness={0.2}
+            borderSize={0.05}
+            circleSize={0.5}
+            circleEdge={1}
+            className="opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+        />
+      </div>
+      <motion.div whileHover={{ y: -10, scale: 1.02 }} className="w-full h-full relative z-20">
+        <Card className="bg-background/70 backdrop-blur-sm border-white/10 w-full h-full flex flex-col shadow-lg">
+          <CardHeader>
+            <CardTitle className="font-headline text-primary">{project.title}</CardTitle>
+            <CardDescription className="text-muted-foreground">{project.description}</CardDescription>
+          </CardHeader>
+          <CardContent className="flex-grow flex flex-col justify-between">
+            <div>
+              <div className="flex flex-wrap gap-2 mb-4">
+                {project.stack.map(tech => <Badge key={tech} variant="secondary">{tech}</Badge>)}
+              </div>
+            </div>
+            {project.link && <Button asChild className="w-full">
+                <a href={project.link} target="_blank" rel="noopener noreferrer">Open Case Study</a>
+            </Button>}
+          </CardContent>
+        </Card>
+      </motion.div>
+    </div>
 )};
 
 const ProjectsPage = () => {
