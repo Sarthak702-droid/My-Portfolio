@@ -18,10 +18,13 @@ const AboutPage = () => {
         >
           <h2 className="font-headline text-4xl text-primary mb-4">About Me</h2>
           <p className="text-foreground mb-4">
-            I am a creative developer and user experience designer with a passion for building beautiful, intuitive, and high-performance web applications. My journey into the world of code began with a fascination for how things work, and it has evolved into a career dedicated to crafting meaningful digital experiences.
+            Hello! I'm Sarthak Tripathy, an aspiring data scientist with a passion for uncovering insights from complex datasets. My journey into data science began with a deep curiosity for patterns and a drive to solve real-world problems through data-driven approaches.
+          </p>
+          <p className="text-foreground mb-4">
+            I specialize in statistical analysis, machine learning, and data visualization. I enjoy transforming raw data into compelling stories and building predictive models that drive decision-making.
           </p>
           <p className="text-muted-foreground">
-            My mission is to bridge the gap between complex technology and human-centric design, creating products that are not only functional but also delightful to use. I thrive in collaborative environments and am always eager to learn new things.
+            I thrive in collaborative environments and am always eager to learn new techniques and technologies. When I'm not analyzing data, you can find me exploring new datasets or reading about the latest advancements in AI.
           </p>
         </motion.div>
         <motion.div
