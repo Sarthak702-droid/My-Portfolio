@@ -11,7 +11,7 @@ const projects = [
     title: "Brain Tumor Analysis",
     description: "A deep learning model to detect and classify brain tumors from MRI scans.",
     stack: ["Python", "Machine Learning", "Deep Learning"],
-    image: "https://picsum.photos/seed/201/600/400",
+    image: "https://images.unsplash.com/photo-1624453009927-1f198150a113?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGJyYWluJTIwbXJpfGVufDB8fHx8MTY3ODg5OTYyMg&ixlib=rb-4.0.3&q=80&w=1080",
     imageHint: "brain MRI",
     link: "https://github.com/Sarthak702-droid/Brain-Tumor-Detection"
   },
