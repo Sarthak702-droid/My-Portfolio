@@ -5,40 +5,40 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/com
 import { motion } from 'framer-motion';
 import { Badge } from '@/components/ui/badge';
 import Image from 'next/image';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 const projects = [
   {
     title: "Brain Tumor Analysis",
     description: "A deep learning model to detect and classify brain tumors from MRI scans.",
     stack: ["Python", "Machine Learning", "Deep Learning"],
-    image: "https://images.unsplash.com/photo-1624453009927-1f198150a113?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGJyYWluJTIwbXJpfGVufDB8fHx8MTY3ODg5OTYyMg&ixlib=rb-4.0.3&q=80&w=1080",
-    imageHint: "brain MRI",
+    imageId: "brain-mri",
     link: "https://github.com/Sarthak702-droid/Brain-Tumor-Detection"
   },
   {
     title: "Project Beta",
     description: "A real-time collaborative whiteboard application using WebSockets.",
     stack: ["React", "Node.js", "Socket.IO"],
-    image: "https://picsum.photos/seed/202/600/400",
-    imageHint: "application interface"
+    imageId: "project-beta",
   },
   {
     title: "Project Gamma",
     description: "A data visualization dashboard for financial analytics.",
     stack: ["D3.js", "Python", "Flask"],
-    image: "https://picsum.photos/seed/203/600/400",
-    imageHint: "dashboard chart"
+    imageId: "project-gamma",
   },
   {
     title: "Project Delta",
     description: "A mobile-first social media app for niche communities.",
     stack: ["React Native", "Firebase"],
-    image: "https://picsum.photos/seed/204/600/400",
-    imageHint: "mobile app"
+    imageId: "project-delta",
   },
 ];
 
-const ProjectCard = ({ project }: { project: typeof projects[0] }) => (
+const ProjectCard = ({ project }: { project: {title: string, description: string, stack: string[], imageId: string, link?: string} }) => {
+  const image = PlaceHolderImages.find(p => p.id === project.imageId);
+  
+  return (
   <motion.div whileHover={{ y: -10, rotateX: 10, scale: 1.05 }} className="w-full h-full" style={{ perspective: 1000 }}>
     <Card className="bg-background/50 backdrop-blur-sm border-white/10 w-full h-full flex flex-col">
       <CardHeader>
@@ -47,20 +47,20 @@ const ProjectCard = ({ project }: { project: typeof projects[0] }) => (
       </CardHeader>
       <CardContent className="flex-grow flex flex-col justify-between">
         <div>
-           <div className="relative w-full h-32 rounded-lg overflow-hidden mb-4">
-            <Image src={project.image} alt={project.title} layout="fill" objectFit="cover" data-ai-hint={project.imageHint} />
-           </div>
+           {image && <div className="relative w-full h-32 rounded-lg overflow-hidden mb-4">
+            <Image src={image.imageUrl} alt={project.title} layout="fill" objectFit="cover" data-ai-hint={image.imageHint} />
+           </div>}
           <div className="flex flex-wrap gap-2 mb-4">
             {project.stack.map(tech => <Badge key={tech} variant="secondary">{tech}</Badge>)}
           </div>
         </div>
-        <Button asChild className="w-full">
+        {project.link && <Button asChild className="w-full">
             <a href={project.link} target="_blank" rel="noopener noreferrer">Open Case Study</a>
-        </Button>
+        </Button>}
       </CardContent>
     </Card>
   </motion.div>
-);
+)};
 
 const ProjectsPage = () => {
   return (
