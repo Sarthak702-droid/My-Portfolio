@@ -17,7 +17,7 @@ const projects = [
   {
     title: "Shopify Sales Dashboard",
     description: "An interactive dashboard visualizing sales data and KPIs for Shopify stores.",
-    stack: ["D3.js", "Python", "Flask"],
+    stack: ["Python", "Power Bi", "Excel"],
     link: "https://github.com/Sarthak702-droid/Shofify-sales-dashboard",
   },
   {
