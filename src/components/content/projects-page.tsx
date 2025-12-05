@@ -26,6 +26,12 @@ const projects = [
     stack: ["Machine Learning", "Deep Learning"],
     link: "https://github.com/Sarthak702-droid/video-sentiment-analysis",
   },
+  {
+    title: "Apex",
+    description: "A cutting-edge project. (You can add a more detailed description here!)",
+    stack: ["New Tech", "Awesome APIs"],
+    link: "https://github.com/Sarthak702-droid/Apex",
+  },
 ];
 
 const ProjectCard = ({ project }: { project: {title: string, description: string, stack: string[], imageId?: string, link?: string} }) => {
