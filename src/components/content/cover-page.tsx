@@ -60,7 +60,7 @@ const CoverPage = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 1.5 }}
         >
-          An Interactive Portfolio Experience
+          Junior Data Scientist
         </motion.p>
         <motion.p
           className="text-muted-foreground mt-6 max-w-xl mx-auto"
