@@ -29,7 +29,7 @@ const projects = [
   {
     title: "Apex",
     description: "A cutting-edge project. (You can add a more detailed description here!)",
-    stack: ["New Tech", "Awesome APIs"],
+    stack: ["NodeJs", "TypeScript"],
     link: "https://github.com/Sarthak702-droid/Apex",
   },
 ];
