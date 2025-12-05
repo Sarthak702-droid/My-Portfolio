@@ -13,7 +13,6 @@ const projects = [
     description: "A deep learning model to detect and classify brain tumors from MRI scans.",
     stack: ["Python", "Machine Learning", "Deep Learning"],
     link: "https://github.com/Sarthak702-droid/Brain-Tumor-Detection",
-    imageId: "brain-mri",
   },
   {
     title: "Project Gamma",
@@ -29,8 +28,8 @@ const projects = [
   },
 ];
 
-const ProjectCard = ({ project }: { project: {title: string, description: string, stack: string[], imageId: string, link?: string} }) => {
-  const image = PlaceHolderImages.find(p => p.id === project.imageId);
+const ProjectCard = ({ project }: { project: {title: string, description: string, stack: string[], imageId?: string, link?: string} }) => {
+  const image = project.imageId ? PlaceHolderImages.find(p => p.id === project.imageId) : null;
   
   return (
   <motion.div whileHover={{ y: -10, rotateX: 10, scale: 1.05 }} className="w-full h-full" style={{ perspective: 1000 }}>
