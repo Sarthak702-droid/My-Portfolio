@@ -8,11 +8,12 @@ import Image from 'next/image';
 
 const projects = [
   {
-    title: "Project Alpha",
+    title: "Brain Tumor Analysis",
     description: "An e-commerce platform with a focus on user experience and performance.",
     stack: ["Next.js", "Stripe", "Tailwind"],
     image: "https://picsum.photos/seed/201/600/400",
-    imageHint: "website screenshot"
+    imageHint: "website screenshot",
+    link: "https://github.com/Sarthak702-droid/Brain-Tumor-Detection"
   },
   {
     title: "Project Beta",
@@ -53,7 +54,9 @@ const ProjectCard = ({ project }: { project: typeof projects[0] }) => (
             {project.stack.map(tech => <Badge key={tech} variant="secondary">{tech}</Badge>)}
           </div>
         </div>
-        <Button className="w-full">Open Case Study</Button>
+        <Button asChild className="w-full">
+            <a href={project.link} target="_blank" rel="noopener noreferrer">Open Case Study</a>
+        </Button>
       </CardContent>
     </Card>
   </motion.div>
