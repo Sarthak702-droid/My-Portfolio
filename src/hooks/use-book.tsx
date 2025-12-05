@@ -5,7 +5,6 @@ import { createContext, useContext, useState, useCallback, useMemo, type ReactNo
 interface BookContextType {
   currentPage: number;
   totalPages: number;
-  isFlipping: boolean;
   turnPage: (page: number) => void;
   turnNext: () => void;
   turnPrev: () => void;
@@ -28,15 +27,12 @@ interface BookProviderProps {
 
 export const BookProvider = ({ children, numPages }: BookProviderProps) => {
   const [currentPage, setCurrentPage] = useState(0);
-  const [isFlipping, setIsFlipping] = useState(false);
 
   const turnPage = useCallback((page: number) => {
-    if (page >= 0 && page < numPages && !isFlipping) {
-      setIsFlipping(true);
+    if (page >= 0 && page < numPages) {
       setCurrentPage(page);
-      setTimeout(() => setIsFlipping(false), 1000); // Corresponds to animation duration
     }
-  }, [numPages, isFlipping]);
+  }, [numPages]);
 
   const turnNext = useCallback(() => {
     if (currentPage < numPages - 1) {
@@ -53,11 +49,10 @@ export const BookProvider = ({ children, numPages }: BookProviderProps) => {
   const value = useMemo(() => ({
     currentPage,
     totalPages: numPages,
-    isFlipping,
     turnPage,
     turnNext,
     turnPrev,
-  }), [currentPage, numPages, isFlipping, turnPage, turnNext, turnPrev]);
+  }), [currentPage, numPages, turnPage, turnNext, turnPrev]);
 
   return (
     <BookContext.Provider value={value}>
