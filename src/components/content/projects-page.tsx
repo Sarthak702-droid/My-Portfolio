@@ -22,8 +22,8 @@ const projects = [
   },
   {
     title: "Video Sentiment Analysis",
-    description: "Analyzing emotions and sentiment from video content using deep learning.",
-    stack: ["React Native", "Firebase"],
+    description: "Unlocking insights from video by analyzing emotions and sentiment.",
+    stack: ["Machine Learning", "Deep Learning"],
   },
 ];
 
