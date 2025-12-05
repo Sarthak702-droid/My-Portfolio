@@ -47,7 +47,8 @@ const CoverPage = () => {
             <motion.span
               key={index}
               variants={letterVariants}
-              style={{ minWidth: char === ' ' ? '0.5em' : 'auto' }}
+              whileHover={{ scale: 1.2, color: '#8A2BE2', y: -5, transition: { type: 'spring', stiffness: 300 } }}
+              style={{ minWidth: char === ' ' ? '0.5em' : 'auto', display: 'inline-block', cursor: 'pointer' }}
             >
               {char}
             </motion.span>
