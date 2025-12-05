@@ -3,13 +3,12 @@
 
 import React from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { BookOpen, User, Code, Briefcase, FileText, Mail } from 'lucide-react';
+import { BookOpen, User, Code, Briefcase, Mail } from 'lucide-react';
 
 import CoverPage from '@/components/content/cover-page';
 import AboutPage from '@/components/content/about-page';
 import SkillsPage from '@/components/content/skills-page';
 import ProjectsPage from '@/components/content/projects-page';
-import ResumePage from '@/components/content/resume-page';
 import ContactPage from '@/components/content/contact-page';
 
 import BalatroAnimation from '@/components/animations/balatro-animation';
@@ -25,7 +24,6 @@ const pageComponents = [
   AboutPage,
   SkillsPage,
   ProjectsPage,
-  ResumePage,
   ContactPage,
 ];
 
@@ -43,7 +41,6 @@ const pageDetails = [
     { title: "About Me", icon: <User /> },
     { title: "Skills", icon: <Code /> },
     { title: "Projects", icon: <Briefcase /> },
-    { title: "Resume", icon: <FileText /> },
     { title: "Contact", icon: <Mail /> },
 ];
 
