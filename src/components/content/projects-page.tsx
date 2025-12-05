@@ -16,13 +16,13 @@ const projects = [
   },
   {
     title: "Shopify Sales Dashboard",
-    description: "An interactive dashboard visualizing sales data and KPIs for Shopify stores.",
+    description: "An interactive dashboard for visualizing sales data and key performance indicators.",
     stack: ["Python", "Power Bi", "Excel"],
     link: "https://github.com/Sarthak702-droid/Shofify-sales-dashboard",
   },
   {
-    title: "Project Delta",
-    description: "A mobile-first social media app for niche communities.",
+    title: "Video Sentiment Analysis",
+    description: "Analyzing emotions and sentiment from video content using deep learning.",
     stack: ["React Native", "Firebase"],
   },
 ];
@@ -39,9 +39,7 @@ const ProjectCard = ({ project }: { project: {title: string, description: string
       </CardHeader>
       <CardContent className="flex-grow flex flex-col justify-between">
         <div>
-           {image && <div className="relative w-full h-32 rounded-lg overflow-hidden mb-4">
-            <Image src={image.imageUrl} alt={project.title} layout="fill" objectFit="cover" data-ai-hint={image.imageHint} />
-           </div>}
+           
           <div className="flex flex-wrap gap-2 mb-4">
             {project.stack.map(tech => <Badge key={tech} variant="secondary">{tech}</Badge>)}
           </div>
