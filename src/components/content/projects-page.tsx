@@ -16,13 +16,6 @@ const projects = [
     imageId: "",
   },
   {
-    title: "Shofify-sales-dashboard",
-    description: "A real-time collaborative whiteboard application using WebSockets.",
-    link: "https://github.com/Sarthak702-droid/Shofify-sales-dashboard",
-    stack: [],
-    imageId: "project-beta",
-  },
-  {
     title: "Project Gamma",
     description: "A data visualization dashboard for financial analytics.",
     stack: ["D3.js", "Python", "Flask"],
