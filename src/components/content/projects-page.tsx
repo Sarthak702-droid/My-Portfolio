@@ -9,10 +9,10 @@ import Image from 'next/image';
 const projects = [
   {
     title: "Brain Tumor Analysis",
-    description: "An e-commerce platform with a focus on user experience and performance.",
-    stack: ["Next.js", "Stripe", "Tailwind"],
+    description: "A deep learning model to detect and classify brain tumors from MRI scans.",
+    stack: ["Python", "Machine Learning", "Deep Learning"],
     image: "https://picsum.photos/seed/201/600/400",
-    imageHint: "website screenshot",
+    imageHint: "brain MRI",
     link: "https://github.com/Sarthak702-droid/Brain-Tumor-Detection"
   },
   {
