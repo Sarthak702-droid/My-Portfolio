@@ -15,8 +15,8 @@ const projects = [
     link: "https://github.com/Sarthak702-droid/Brain-Tumor-Detection",
   },
   {
-    title: "Project Gamma",
-    description: "A data visualization dashboard for financial analytics.",
+    title: "Shopify Sales Dashboard",
+    description: "An interactive dashboard visualizing sales data and KPIs for Shopify stores.",
     stack: ["D3.js", "Python", "Flask"],
     link: "https://github.com/Sarthak702-droid/Shofify-sales-dashboard",
   },
